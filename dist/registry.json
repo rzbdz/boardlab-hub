@@ -1,5 +1,48 @@
 {
   "schema": 1,
-  "generatedAt": null,
-  "modules": []
+  "generatedAt": "2026-12-27T00:00:00Z",
+  "modules": [
+    {
+      "id": "alerts",
+      "version": "0.1.0",
+      "downloadUrl": "https://github.com/rzbdz/boardlab-hub/releases/download/boardlab-mainline-v0.1.0/alerts-0.1.0.tgz",
+      "sha256": "c3baebab3b18365a7c57c4e024656fabd6377ac6b8cabf37bb18c4f743c3c560"
+    },
+    {
+      "id": "boardctrl",
+      "version": "0.1.0",
+      "downloadUrl": "https://github.com/rzbdz/boardlab-hub/releases/download/boardlab-mainline-v0.1.0/boardctrl-0.1.0.tgz",
+      "sha256": "036f8d30f4823e97677b478e251eb23ae02b31519b5f6c62ffc58d5aa2be4cc1"
+    },
+    {
+      "id": "console-watch",
+      "version": "0.1.0",
+      "downloadUrl": "https://github.com/rzbdz/boardlab-hub/releases/download/boardlab-mainline-v0.1.0/console-watch-0.1.0.tgz",
+      "sha256": "b7d072e24c034e17374d3de4e0cb01512270972f21fea2894a9a720d3ba79df0"
+    },
+    {
+      "id": "feedback",
+      "version": "0.1.0",
+      "downloadUrl": "https://github.com/rzbdz/boardlab-hub/releases/download/boardlab-mainline-v0.1.0/feedback-0.1.0.tgz",
+      "sha256": "356e1176a9a6c2f2a186577eac8d928e87af626fecd534dc3641cb7cd93a566e"
+    },
+    {
+      "id": "human",
+      "version": "0.1.0",
+      "downloadUrl": "https://github.com/rzbdz/boardlab-hub/releases/download/boardlab-mainline-v0.1.0/human-0.1.0.tgz",
+      "sha256": "7c45ee47af2d53852dd89fe76bcb659905f8f07820f63a81fabcfbea0b53f76d"
+    },
+    {
+      "id": "nyaterm",
+      "version": "0.1.0",
+      "downloadUrl": "https://github.com/rzbdz/boardlab-hub/releases/download/boardlab-mainline-v0.1.0/nyaterm-0.1.0.tgz",
+      "sha256": "07b4507c250650d84c25f32dee6306f90bdc1256abd29c11466553dbf3d782eb"
+    },
+    {
+      "id": "serial-mux",
+      "version": "0.1.0",
+      "downloadUrl": "https://github.com/rzbdz/boardlab-hub/releases/download/boardlab-mainline-v0.1.0/serial-mux-0.1.0.tgz",
+      "sha256": "842faf7424d0b8d1c916a166b94ba5ee7a8a0097fab9d48cccf737331b0e6513"
+    }
+  ]
 }

@@ -1,6 +1,6 @@
 # BoardLab module hub
 
-This public repository publishes immutable BoardLab module archives from GitHub Releases. `dist/registry.json` is the small registry consumed by installers; each entry names a release asset and its SHA-256 digest.
+This public repository publishes immutable BoardLab module archives from GitHub Releases. `dist/registry.json` is the marketplace registry consumed by BoardLab; each module includes metadata and a `versions` list with immutable asset URLs and SHA-256 digests. The top-level `schema` and latest-version fields remain for the hub checker and older index consumers.
 
 ## Add a public module
 
@@ -36,13 +36,24 @@ The hexadecimal output must equal the `sha256` field for the same `id` and `vers
 ```json
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T00:00:00.000Z",
+  "schemaVersion": 1,
+  "name": "BoardLab public module hub",
+  "updatedAt": "2026-12-26T00:00:00.000Z",
   "modules": [
     {
       "id": "console-serial-mux",
+      "name": "Console serial mux",
+      "category": "console",
+      "description": "...",
+      "contracts": [],
       "version": "1.0.0",
       "downloadUrl": "https://github.com/rzbdz/boardlab-hub/releases/download/console-serial-mux-v1.0.0/console-serial-mux-1.0.0.tgz",
-      "sha256": "..."
+      "sha256": "...",
+      "versions": [{
+        "version": "1.0.0",
+        "downloadUrl": "https://github.com/rzbdz/boardlab-hub/releases/download/console-serial-mux-v1.0.0/console-serial-mux-1.0.0.tgz",
+        "sha256": "..."
+      }]
     }
   ]
 }

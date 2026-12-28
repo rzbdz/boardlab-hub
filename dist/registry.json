@@ -1,48 +1,138 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T00:00:00Z",
+  "generatedAt": "2026-12-28T00:00:00Z",
   "modules": [
     {
       "id": "alerts",
       "version": "0.1.0",
       "downloadUrl": "https://github.com/rzbdz/boardlab-hub/releases/download/boardlab-mainline-v0.1.0/alerts-0.1.0.tgz",
-      "sha256": "c3baebab3b18365a7c57c4e024656fabd6377ac6b8cabf37bb18c4f743c3c560"
+      "sha256": "c3baebab3b18365a7c57c4e024656fabd6377ac6b8cabf37bb18c4f743c3c560",
+      "name": "Alerts",
+      "category": "notifications",
+      "description": "Store module alerts, emit generic notifications, and optionally post to a webhook.",
+      "contracts": [
+        "module.state@1",
+        "module.events@1"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "downloadUrl": "https://github.com/rzbdz/boardlab-hub/releases/download/boardlab-mainline-v0.1.0/alerts-0.1.0.tgz",
+          "sha256": "c3baebab3b18365a7c57c4e024656fabd6377ac6b8cabf37bb18c4f743c3c560"
+        }
+      ]
     },
     {
       "id": "boardctrl",
       "version": "0.1.0",
       "downloadUrl": "https://github.com/rzbdz/boardlab-hub/releases/download/boardlab-mainline-v0.1.0/boardctrl-0.1.0.tgz",
-      "sha256": "036f8d30f4823e97677b478e251eb23ae02b31519b5f6c62ffc58d5aa2be4cc1"
+      "sha256": "036f8d30f4823e97677b478e251eb23ae02b31519b5f6c62ffc58d5aa2be4cc1",
+      "name": "Boardctrl external boards",
+      "category": "boards",
+      "description": "Expose a boardctrld host through generic external-board and console contracts.",
+      "contracts": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "downloadUrl": "https://github.com/rzbdz/boardlab-hub/releases/download/boardlab-mainline-v0.1.0/boardctrl-0.1.0.tgz",
+          "sha256": "036f8d30f4823e97677b478e251eb23ae02b31519b5f6c62ffc58d5aa2be4cc1"
+        }
+      ]
     },
     {
       "id": "console-watch",
       "version": "0.1.0",
       "downloadUrl": "https://github.com/rzbdz/boardlab-hub/releases/download/boardlab-mainline-v0.1.0/console-watch-0.1.0.tgz",
-      "sha256": "b7d072e24c034e17374d3de4e0cb01512270972f21fea2894a9a720d3ba79df0"
+      "sha256": "b7d072e24c034e17374d3de4e0cb01512270972f21fea2894a9a720d3ba79df0",
+      "name": "Console watch",
+      "category": "monitoring",
+      "description": "Poll read-only console history for configured patterns and raise generic alerts.",
+      "contracts": [
+        "module.state@1",
+        "module.events@1"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "downloadUrl": "https://github.com/rzbdz/boardlab-hub/releases/download/boardlab-mainline-v0.1.0/console-watch-0.1.0.tgz",
+          "sha256": "b7d072e24c034e17374d3de4e0cb01512270972f21fea2894a9a720d3ba79df0"
+        }
+      ]
     },
     {
       "id": "feedback",
       "version": "0.1.0",
       "downloadUrl": "https://github.com/rzbdz/boardlab-hub/releases/download/boardlab-mainline-v0.1.0/feedback-0.1.0.tgz",
-      "sha256": "356e1176a9a6c2f2a186577eac8d928e87af626fecd534dc3641cb7cd93a566e"
+      "sha256": "356e1176a9a6c2f2a186577eac8d928e87af626fecd534dc3641cb7cd93a566e",
+      "name": "Feedback inbox",
+      "category": "community",
+      "description": "Durable feedback submitted by BoardLab users and agents.",
+      "contracts": [
+        "module.state@1"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "downloadUrl": "https://github.com/rzbdz/boardlab-hub/releases/download/boardlab-mainline-v0.1.0/feedback-0.1.0.tgz",
+          "sha256": "356e1176a9a6c2f2a186577eac8d928e87af626fecd534dc3641cb7cd93a566e"
+        }
+      ]
     },
     {
       "id": "human",
       "version": "0.1.0",
       "downloadUrl": "https://github.com/rzbdz/boardlab-hub/releases/download/boardlab-mainline-v0.1.0/human-0.1.0.tgz",
-      "sha256": "7c45ee47af2d53852dd89fe76bcb659905f8f07820f63a81fabcfbea0b53f76d"
+      "sha256": "7c45ee47af2d53852dd89fe76bcb659905f8f07820f63a81fabcfbea0b53f76d",
+      "name": "Human requests",
+      "category": "workflow",
+      "description": "Create durable requests for a person and read their answers.",
+      "contracts": [
+        "module.request-answer@1"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "downloadUrl": "https://github.com/rzbdz/boardlab-hub/releases/download/boardlab-mainline-v0.1.0/human-0.1.0.tgz",
+          "sha256": "7c45ee47af2d53852dd89fe76bcb659905f8f07820f63a81fabcfbea0b53f76d"
+        }
+      ]
     },
     {
       "id": "nyaterm",
       "version": "0.1.0",
       "downloadUrl": "https://github.com/rzbdz/boardlab-hub/releases/download/boardlab-mainline-v0.1.0/nyaterm-0.1.0.tgz",
-      "sha256": "07b4507c250650d84c25f32dee6306f90bdc1256abd29c11466553dbf3d782eb"
+      "sha256": "07b4507c250650d84c25f32dee6306f90bdc1256abd29c11466553dbf3d782eb",
+      "name": "nyaterm shared serial ports",
+      "category": "boards",
+      "description": "Expose shared nyaterm serial ports as console-only external boards.",
+      "contracts": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "downloadUrl": "https://github.com/rzbdz/boardlab-hub/releases/download/boardlab-mainline-v0.1.0/nyaterm-0.1.0.tgz",
+          "sha256": "07b4507c250650d84c25f32dee6306f90bdc1256abd29c11466553dbf3d782eb"
+        }
+      ]
     },
     {
       "id": "serial-mux",
       "version": "0.1.0",
       "downloadUrl": "https://github.com/rzbdz/boardlab-hub/releases/download/boardlab-mainline-v0.1.0/serial-mux-0.1.0.tgz",
-      "sha256": "842faf7424d0b8d1c916a166b94ba5ee7a8a0097fab9d48cccf737331b0e6513"
+      "sha256": "842faf7424d0b8d1c916a166b94ba5ee7a8a0097fab9d48cccf737331b0e6513",
+      "name": "serial-mux console backend",
+      "category": "console",
+      "description": "Expose local serial-mux daemons through the generic console-backend contract.",
+      "contracts": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "downloadUrl": "https://github.com/rzbdz/boardlab-hub/releases/download/boardlab-mainline-v0.1.0/serial-mux-0.1.0.tgz",
+          "sha256": "842faf7424d0b8d1c916a166b94ba5ee7a8a0097fab9d48cccf737331b0e6513"
+        }
+      ]
     }
-  ]
+  ],
+  "schemaVersion": 1,
+  "name": "BoardLab public module hub",
+  "updatedAt": "2026-12-28T00:00:00Z"
 }

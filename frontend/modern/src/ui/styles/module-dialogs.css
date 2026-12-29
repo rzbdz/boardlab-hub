@@ -1,0 +1,53 @@
+/* ---------- Dialogs: Source Picker & Local Install ---------- */
+
+.mod-picker-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.mod-picker-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-control);
+  border: 1px solid var(--hairline);
+  background: var(--surface-subtle);
+  cursor: pointer;
+  transition: border-color 0.14s ease, background 0.14s ease;
+}
+
+.mod-picker-item:hover {
+  border-color: var(--border-strong);
+}
+
+.mod-picker-item.selected {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.mod-picker-item input[type="radio"] {
+  accent-color: var(--accent);
+  flex: none;
+}
+
+.mod-picker-main {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.mod-path-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.mod-path-row .input {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.mod-local-preview {
+  padding-top: var(--space-1);
+}

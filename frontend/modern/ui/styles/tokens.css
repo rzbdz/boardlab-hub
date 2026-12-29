@@ -1,0 +1,175 @@
+/* BoardLab Design Tokens: fonts, colours, radii, shadows, type scale and spacing. */
+
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/inter-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/inter-latin-500-normal.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/inter-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Surfaces & Canvas */
+  --canvas: #EEF1F5;
+  --surface: #FFFFFF;
+  --surface-subtle: #F7F9FC;
+  --surface-hover: #F5F7FA;
+  --surface-active: #EDF2FF;
+  --topbar-bg: rgba(255, 255, 255, 0.88);
+  --hairline: #E6E9EF;
+  --hairline-soft: #EDF0F5;
+  --border-strong: #CFD6E2;
+
+  /* Foreground */
+  --fg: #101828;
+  --fg-2: #475467;
+  --fg-3: #667085;
+  --fg-inv: #FFFFFF;
+
+  /* Brand & Accent */
+  --accent: #0F62FE;
+  --accent-hover: #0043CE;
+  --accent-soft: #EEF4FF;
+  --accent-fg: #FFFFFF;
+
+  /* Semantic Status */
+  --free: #12B76A;
+  --free-soft: rgba(18, 183, 106, 0.14);
+  --busy: #8C95A6;
+  --busy-soft: rgba(140, 149, 166, 0.16);
+  --empty-bg: #EEF1F6;
+  --empty-fg: #7B8494;
+  --danger: #E53935;
+  --danger-hover: #C62828;
+  --danger-soft: rgba(229, 57, 53, 0.10);
+  --warn: #B45309;
+  --warn-soft: #FFFBEB;
+  --warn-border: #FDE68A;
+  --ok-border: #BBF7D0;
+  --err-border: #FECACA;
+
+  /* Elevation */
+  --panel-shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 8px 24px rgba(16, 24, 40, 0.06);
+  --sheet-shadow: 0 2px 8px rgba(16, 24, 40, 0.08), 0 24px 56px rgba(16, 24, 40, 0.16);
+  --menu-shadow: 0 4px 16px rgba(16, 24, 40, 0.12), 0 1px 3px rgba(16, 24, 40, 0.06);
+  --control-shadow: 0 1px 2px rgba(16, 24, 40, 0.08);
+  --thumb-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+  --scrim: rgba(15, 23, 42, 0.24);
+
+  /* Terminal */
+  --term-bg: #111622;
+  --term-header: #171D2B;
+  --term-border: #242C3D;
+  --term-fg: #E2E8F0;
+  --term-muted: #8B96AC;
+
+  /* Radii */
+  --radius-panel: 16px;
+  --radius-sheet: 18px;
+  --radius-control: 10px;
+  --radius-sm: 8px;
+  --radius-xs: 6px;
+  --radius-pill: 999px;
+
+  /* Type Scale: 12 / 13 / 14 / 16 / 22 / 28 */
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-base: 14px;
+  --text-md: 16px;
+  --text-lg: 22px;
+  --text-xl: 28px;
+
+  /* Spacing Scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Layout */
+  --header-h: 60px;
+  --header-compact-h: 100px;
+  --nav-control-h: 36px;
+  --brand-mark-size: 28px;
+  --content-max: 1240px;
+
+  /* Typography */
+  --sans: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+  --mono: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --canvas: #0D1015;
+  --surface: #161B23;
+  --surface-subtle: #1C222D;
+  --surface-hover: #1E2530;
+  --surface-active: rgba(76, 141, 255, 0.14);
+  --topbar-bg: rgba(18, 22, 30, 0.86);
+  --hairline: #232A36;
+  --hairline-soft: #1E2430;
+  --border-strong: #343E50;
+
+  --fg: #F1F5F9;
+  --fg-2: #A6B2C6;
+  --fg-3: #7D899E;
+  --fg-inv: #0B0F17;
+
+  --accent: #4C8DFF;
+  --accent-hover: #6BA2FF;
+  --accent-soft: rgba(76, 141, 255, 0.16);
+  --accent-fg: #FFFFFF;
+
+  --free: #22C55E;
+  --free-soft: rgba(34, 197, 94, 0.16);
+  --busy: #64748B;
+  --busy-soft: rgba(100, 116, 139, 0.20);
+  --empty-bg: #202734;
+  --empty-fg: #7D899E;
+  --danger: #F87171;
+  --danger-hover: #EF4444;
+  --danger-soft: rgba(248, 113, 113, 0.14);
+  --warn: #F5B942;
+  --warn-soft: rgba(245, 185, 66, 0.12);
+  --warn-border: rgba(245, 185, 66, 0.28);
+  --ok-border: rgba(34, 197, 94, 0.28);
+  --err-border: rgba(248, 113, 113, 0.30);
+
+  /* Dark theme uses a hairline instead of a panel shadow */
+  --panel-shadow: none;
+  --sheet-shadow: 0 4px 16px rgba(0, 0, 0, 0.45), 0 24px 64px rgba(0, 0, 0, 0.62);
+  --menu-shadow: 0 8px 28px rgba(0, 0, 0, 0.55), 0 0 0 1px var(--hairline);
+  --control-shadow: 0 1px 3px rgba(0, 0, 0, 0.40);
+  --thumb-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+  --scrim: rgba(0, 0, 0, 0.52);
+
+  --term-bg: #0A0D13;
+  --term-header: #101520;
+  --term-border: #1E2534;
+  --term-fg: #DDE5F0;
+  --term-muted: #7C889E;
+}

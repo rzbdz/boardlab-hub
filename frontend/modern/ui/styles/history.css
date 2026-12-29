@@ -1,0 +1,221 @@
+/* History feature styles. */
+
+.hist-toolbar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+  flex-wrap: wrap;
+}
+
+.hist-filter-btn {
+  flex: none;
+}
+
+.hist-filter-summary,
+.hist-recovery {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-3);
+  font-size: var(--text-sm);
+  overflow-wrap: anywhere;
+}
+
+.hist-filter-summary {
+  margin-bottom: var(--space-4);
+  color: var(--fg-2);
+}
+
+.hist-recovery {
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-control);
+  background: var(--danger-soft);
+  color: var(--fg);
+}
+
+.hist-limit {
+  margin: 0;
+  text-align: center;
+  color: var(--fg-3);
+  font-size: var(--text-sm);
+}
+
+.hist-row {
+  border-bottom: 1px solid var(--hairline-soft);
+}
+
+.hist-row:last-child {
+  border-bottom: none;
+}
+
+.hist-head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  padding: var(--space-3) var(--space-5);
+  min-height: 64px;
+  border: none;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.12s ease;
+}
+
+.hist-head:hover {
+  background: var(--surface-hover);
+}
+
+.hist-gutter {
+  width: 44px;
+  flex: none;
+  font-size: var(--text-xs);
+  color: var(--fg-3);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.hist-avatar-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-pill);
+  background: var(--surface-subtle);
+  color: var(--fg-2);
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+
+.hist-main {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.hist-title {
+  font-size: var(--text-base);
+  font-weight: 600;
+  color: var(--fg);
+  line-height: 1.35;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hist-sub {
+  font-size: var(--text-sm);
+  color: var(--fg-3);
+  margin-top: 2px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hist-err {
+  color: var(--danger);
+  font-weight: 500;
+}
+
+.hist-right {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-xs);
+  color: var(--fg-3);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  flex: none;
+}
+
+.hist-right.is-active {
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.hist-detail {
+  padding: var(--space-1) var(--space-5) var(--space-4) 100px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.hist-steps {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.hist-step {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-3);
+  font-size: var(--text-sm);
+  color: var(--fg-2);
+  line-height: 1.45;
+}
+
+.hist-step.is-fail {
+  color: var(--danger);
+}
+
+.hist-step-time {
+  width: 64px;
+  flex: none;
+  font-size: var(--text-xs);
+  color: var(--fg-3);
+  font-variant-numeric: tabular-nums;
+}
+
+.hist-step-action {
+  font-weight: 500;
+  color: var(--fg);
+  white-space: nowrap;
+  flex: none;
+}
+
+.hist-step.is-fail .hist-step-action {
+  color: var(--danger);
+}
+
+.hist-step-detail {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.hist-more {
+  display: flex;
+  justify-content: center;
+  padding-top: var(--space-1);
+}
+
+@media (max-width: 820px) {
+  .hist-head {
+    padding: var(--space-3) var(--space-4);
+    gap: var(--space-2);
+    align-items: flex-start;
+  }
+
+  .hist-gutter {
+    width: 38px;
+    padding-top: 6px;
+  }
+
+  .hist-title,
+  .hist-sub {
+    white-space: normal;
+  }
+
+  .hist-right {
+    padding-top: 4px;
+  }
+
+  .hist-detail {
+    padding: var(--space-1) var(--space-4) var(--space-4) var(--space-4);
+  }
+
+  .hist-step {
+    flex-wrap: wrap;
+    gap: var(--space-1) var(--space-2);
+  }
+}

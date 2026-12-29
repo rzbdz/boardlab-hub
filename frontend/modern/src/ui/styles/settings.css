@@ -1,0 +1,101 @@
+/* Settings Feature: module auto-sync configuration panel. */
+
+.settings-page {
+  max-width: 880px;
+}
+
+.settings-page > .panel {
+  box-shadow: var(--panel-shadow);
+  transition: border-color .14s ease, transform .14s ease;
+}
+
+.settings-page > .panel:hover {
+  border-color: var(--border-strong);
+}
+
+.settings-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.settings-channel {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-inline-size: 0;
+}
+
+.settings-channel:disabled button {
+  cursor: default;
+  opacity: .65;
+}
+
+.settings-warn {
+  padding: 10px 12px;
+  border-radius: var(--radius-control);
+  background: var(--warn-soft);
+  border: 1px solid var(--hairline);
+  color: var(--fg);
+  font-size: var(--text-sm);
+  line-height: 1.45;
+}
+
+.settings-card-title-wrap {
+  min-width: 0;
+}
+
+.settings-card-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--fg);
+  line-height: 1.35;
+}
+
+.settings-card-sub {
+  margin: 4px 0 0;
+  font-size: var(--text-sm);
+  color: var(--fg-3);
+}
+
+.settings-minutes-row {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.settings-minutes-input {
+  width: 112px;
+}
+
+.settings-minutes-unit {
+  font-size: var(--text-sm);
+  color: var(--fg-2);
+}
+
+.settings-hint,
+.settings-error {
+  font-size: var(--text-xs);
+}
+
+.settings-hint {
+  color: var(--fg-3);
+}
+
+.settings-error {
+  color: var(--danger);
+}
+
+.settings-minutes-input[aria-invalid="true"] {
+  border-color: var(--danger);
+}
+
+.settings-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}

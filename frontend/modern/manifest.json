@@ -1,0 +1,1 @@
+{"id":"modern-workbench","name":"Modern","category":"frontend","version":"0.1.0","entry":"node index.mjs","contracts":[],"ui":{"title":"Modern","frontend":{"version":1,"entry":"index.html"}}}

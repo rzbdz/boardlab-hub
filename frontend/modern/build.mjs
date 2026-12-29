@@ -8,6 +8,7 @@ await build({
   bundle: true,
   format: 'esm',
   platform: 'browser',
+  jsx: 'automatic',
   target: 'es2022',
   minify: true,
   define: { 'process.env.NODE_ENV': '"production"' },
